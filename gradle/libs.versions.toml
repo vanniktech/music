@@ -9,5 +9,5 @@ kotlinx-datetime = "org.jetbrains.kotlinx:kotlinx-datetime:0.8.0"
 ktor-client-okhttp = { module = "io.ktor:ktor-client-okhttp", version.ref = "ktor" }
 
 [plugins]
-codequalitytools = { id = "com.vanniktech.code.quality.tools", version = "0.25.0" }
+codequalitytools = { id = "com.vanniktech.code.quality.tools", version = "0.26.0" }
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
